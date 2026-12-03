@@ -105,5 +105,23 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {}
+  },
+  {
+    "name": "Search",
+    "url": "https://search.lezwatchtv.com",
+    "icon": "https://icons.duckduckgo.com/ip3/search.lezwatchtv.com.ico",
+    "slug": "search",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 198,
+    "timeDay": 267,
+    "timeWeek": 235,
+    "timeMonth": 198,
+    "timeYear": 198,
+    "dailyMinutesDown": {}
   }
 ]
