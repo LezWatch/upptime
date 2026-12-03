@@ -19,12 +19,10 @@ sites:
   - name: Search Server
     url: https://search.lezwatchtv.com/health
     __dangerous__body_down_if_text_missing: '{"status":"available"}'
+    type: globalping
   - name: App Server
     url: https://pwa.lezwatchtv.com/up
     __dangerous__body_down_if_text_missing: 'HTTP request received.'
-    type: globalping
-  - name: Search
-    url: https://search.lezwatchtv.com
     type: globalping
 status-website:
   cname: status.lezwatchtv.com
