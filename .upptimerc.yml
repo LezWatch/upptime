@@ -16,8 +16,14 @@ sites:
   - name: Documentation
     url: https://docs.lezwatchtv.com
     type: globalping
-  - name: Search
-    url: https://search.lezwatchtv.com
+  - name: Search Service
+    url: https://search.lezwatchtv.com/health
+    type: globalping
+    __dangerous__body_down_if_text_missing: '{"status":"available"}'
+  - name: App Service
+    url: https://pwa.lezwatchtv.com/up
+    type: globalping
+    __dangerous__body_down_if_text_missing: 'Application up'
 status-website:
   cname: status.lezwatchtv.com
   logoUrl: https://status.lezwatchtv.com/logo.svg
